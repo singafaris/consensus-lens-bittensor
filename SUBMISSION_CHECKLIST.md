@@ -8,7 +8,7 @@ HackQuest account verified + registered + draft saved (per tracker 13 Dec 2026);
 
 - [x] Register on HackQuest and join the hackathon (one team, one project; team size 1–5)
 - [ ] Confirm eligibility details on the platform (18+, local laws/sanctions)
-- [ ] Create the public GitHub repo and push (agent prepares code/docs; user owns the account)
+- [x] Create the public GitHub repo and push — https://github.com/singafaris/consensus-lens-bittensor (public, 15 Dec 2026, 31 tests OK)
 - [ ] Record/upload the demo video and verify the link logged-out
 - [ ] Submit the project form before the deadline and save proof of submission
 - [ ] If we win: complete KYC/sanctions verification under real name, confirm the USDC payout chain with organizers (not stated on the official page), and provide a valid wallet address for that chain only after confirming it
